@@ -1,5 +1,7 @@
 # GBM Vessel Co-option Model
 
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/liamshr/gbm-vessel-cooption-model/blob/main/gbm_vessel_cooption_model.ipynb)
+
 A mathematical model of glioblastoma (GBM) vessel co-option: an axisymmetric arteriovenous vessel network embedded in a 2D tissue domain, with a library of vascular, chemical, cellular and mechanical equations for a coupled ODE–PDE model.
 
 Advised by Dr. Paula Vasquez.
@@ -25,6 +27,8 @@ Advised by Dr. Paula Vasquez.
 pip install -r requirements.txt
 jupyter notebook gbm_vessel_cooption_model.ipynb
 ```
+
+Or open it in Google Colab with the badge above (the first code cell installs Shapely ≥ 2.1 there).
 
 Run all cells. Part I builds and checks the geometry in a few seconds; Part II is equations only. Requires Shapely ≥ 2.1 for the constrained Delaunay mesh.
 
